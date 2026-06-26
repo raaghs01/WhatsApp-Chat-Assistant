@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+
+# Training data - private WhatsApp chats (contains PII, not for distribution)
+combined_text.txt
+data/
+fine_tuning.json
+
+# Model checkpoints - large binary files
+*.pth
+pre_training/
+fine_tuning/
+
+# Environment
+.env
+*.env
